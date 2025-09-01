@@ -1,0 +1,24 @@
+{
+  "name": "structured_output",
+  "content": "Generate structured output in the following format:\n\nOutput Format: {{output_format}}\nRequired Fields: {{required_fields}}\nContent Topic: {{topic}}\nAdditional Requirements: {{requirements}}\n\nPlease ensure the output:\n- Follows the exact format specified\n- Includes all required fields\n- Is well-structured and consistent\n- Meets all additional requirements\n\nGenerate the structured content:",
+  "variables": [
+    "output_format",
+    "required_fields",
+    "requirements",
+    "topic"
+  ],
+  "category": "content_types",
+  "description": "Template for generating structured output",
+  "version": "1.0.0",
+  "author": "system",
+  "created_at": "2025-09-01T21:51:04.295892",
+  "updated_at": "2025-09-01T21:51:04.295892",
+  "tags": [
+    "structured",
+    "format",
+    "json",
+    "data"
+  ],
+  "few_shot_examples": [],
+  "metadata": {}
+}

@@ -1,0 +1,23 @@
+{
+  "name": "ab_testing_variation",
+  "content": "Generate a variation of the following content for A/B testing:\n\nOriginal Content: {{original_content}}\nVariation Type: {{variation_type}}\nTarget Audience: {{target_audience}}\nKey Metrics: {{key_metrics}}\n\nCreate a {{variation_type}} variation that:\n- Maintains the core message\n- Tests a different approach for {{key_metrics}}\n- Is suitable for {{target_audience}}\n- Provides clear differentiation for testing\n\nGenerate the variation:",
+  "variables": [
+    "key_metrics",
+    "original_content",
+    "target_audience",
+    "variation_type"
+  ],
+  "category": "base",
+  "description": "Template for generating A/B test variations",
+  "version": "1.0.0",
+  "author": "system",
+  "created_at": "2025-09-01T21:51:04.289711",
+  "updated_at": "2025-09-01T21:51:04.289711",
+  "tags": [
+    "ab_testing",
+    "variation",
+    "testing"
+  ],
+  "few_shot_examples": [],
+  "metadata": {}
+}

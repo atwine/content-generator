@@ -1,0 +1,23 @@
+{
+  "name": "base_content_generation",
+  "content": "You are an AI assistant helping to generate high-quality content.\n\nTask: {{task}}\nContext: {{context}}\nRequirements: {{requirements}}\n\nPlease generate content that is:\n- Clear and well-structured\n- Appropriate for the target audience\n- Engaging and informative\n- Following the specified requirements\n\nContent to generate: {{prompt}}",
+  "variables": [
+    "context",
+    "prompt",
+    "requirements",
+    "task"
+  ],
+  "category": "base",
+  "description": "Base template for general content generation",
+  "version": "1.0.0",
+  "author": "system",
+  "created_at": "2025-09-01T21:51:04.286288",
+  "updated_at": "2025-09-01T21:51:04.286288",
+  "tags": [
+    "base",
+    "content",
+    "general"
+  ],
+  "few_shot_examples": [],
+  "metadata": {}
+}

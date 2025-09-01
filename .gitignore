@@ -1,0 +1,51 @@
+# Python bytecode and caches
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments (root or nested)
+.venv/
+venv/
+ENV/
+env/
+**/.venv/
+**/venv/
+**/ENV/
+**/env/
+.python-version
+
+# Environment & secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Logs
+*.log
+logs/
+**/logs/
+
+# Databases & local data
+*.db
+*.sqlite3
+*.sqlite
+*.db-journal
+learning_data/
+streamlit-content-app/src/data/*.db
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build artifacts
+*.egg-info/
+*.egg
+.dist/
+build/
+dist/
